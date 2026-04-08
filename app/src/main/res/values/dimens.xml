@@ -1,0 +1,5 @@
+<resources>
+    <dimen name="card_stroke_default">1dp</dimen>
+    <dimen name="card_stroke_active">3dp</dimen>
+    <dimen name="card_corner_radius_large">16dp</dimen>
+</resources>

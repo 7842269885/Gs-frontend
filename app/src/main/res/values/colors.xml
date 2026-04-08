@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="splash_gradient_start">#1976D2</color>
+    <color name="splash_gradient_end">#42A5F5</color>
+
+    <!-- Onboarding Colors -->
+    <color name="onboarding_bg">#F1F7FC</color> <!-- Light blue background -->
+    <color name="onboarding_badge">#1E88E5</color> <!-- Darker blue circle background -->
+    <color name="onboarding_text_primary">#102A43</color> <!-- Very dark blue for title -->
+    <color name="onboarding_text_secondary">#486581</color> <!-- Muted blue/gray for description -->
+    <color name="onboarding_button_blue">#1E88E5</color>
+    <color name="onboarding_dot_inactive">#D9E2EC</color>
+
+    <!-- Theme & App Colors -->
+    <color name="blue_primary">#1E88E5</color>
+    <color name="blue_dark">#1565C0</color>
+    <color name="blue_light">#E3F2FD</color>
+    <color name="soil_brown">#795548</color>
+    <color name="gray_text">#757575</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#1A1A1A</color>
+    <color name="text_secondary">#666666</color>
+
+    <!-- Input Field Styles -->
+    <color name="input_stroke_default">#BDBDBD</color> <!-- Darker gray for better visibility -->
+    <color name="input_stroke_active">@color/blue_primary</color>
+    <color name="input_hint">#616161</color> <!-- Darker hint for legibility -->
+
+    <!-- Figma Palette -->
+    <color name="bg_dashboard">#F0F4F8</color>
+    <color name="accent_yellow">#FFF9C4</color>
+    <color name="accent_blue">#E3F2FD</color>
+    <color name="accent_orange">#FFF3E0</color>
+    <color name="accent_red">#FFEBEE</color>
+    <color name="purple_promo_start">#9C27B0</color>
+    <color name="purple_promo_end">#E1BEE7</color>
+    <color name="progress_bg">#E0E0E0</color>
+    <color name="notification_red">#FF5252</color>
+
+    <!-- Icon Tints -->
+    <color name="tint_seed">#D1E2FF</color> <!-- Light blue -->
+    <color name="tint_guide">#E3F2FD</color>
+    <color name="tint_weather">#FFF9C4</color>
+    <color name="tint_market">#FFE0B2</color>
+
+    <!-- Nature Theme (Plant Health Scanner) -->
+    <color name="leaf_green">#2E7D32</color>
+    <color name="leaf_green_light">#E8F5E9</color>
+    <color name="leaf_green_dark">#1B5E20</color>
+    <color name="tint_scanner">#E8F5E9</color>
+
+    <!-- Notification Category Colors -->
+    <color name="orange_primary">#F57C00</color>
+    <color name="orange_light">#FFF3E0</color>
+    <color name="red_primary">#D32F2F</color>
+    <color name="red_light">#FFEBEE</color>
+</resources>

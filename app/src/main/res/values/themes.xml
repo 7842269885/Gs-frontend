@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.Growsmart" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/blue_primary</item>
+        <item name="colorPrimaryVariant">@color/blue_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/blue_primary</item>
+        <item name="colorSecondaryVariant">@color/blue_dark</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+
+        <!-- UI Improvements -->
+        <item name="android:windowBackground">@color/white</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textColorHint">@color/input_hint</item>
+        <item name="colorControlNormal">@color/input_stroke_default</item>
+        <item name="colorControlActivated">@color/input_stroke_active</item>
+    </style>
+</resources>

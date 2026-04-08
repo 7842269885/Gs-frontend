@@ -1,0 +1,49 @@
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :app:processDebugNavigationResources UP-TO-DATE
+> Task :app:parseDebugLocalResources UP-TO-DATE
+> Task :app:generateDebugRFile UP-TO-DATE
+
+> Task :app:compileDebugKotlin
+e: file:///C:/Users/C.MADHU%20SUDHAN%20NAIDU/AndroidStudioProjects/Growsmart/app/src/main/java/com/simats/growsmart/CropRecommendationActivity.kt:19:5 'onCreate' overrides nothing. Potential signatures for overriding:
+fun onCreate(p0: Bundle?): Unit
+fun onCreate(p0: Bundle?, p1: PersistableBundle?): Unit
+e: file:///C:/Users/C.MADHU%20SUDHAN%20NAIDU/AndroidStudioProjects/Growsmart/app/src/main/java/com/simats/growsmart/CropRecommendationActivity.kt:19:47 Unresolved reference 'Bundle'.
+e: file:///C:/Users/C.MADHU%20SUDHAN%20NAIDU/AndroidStudioProjects/Growsmart/app/src/main/java/com/simats/growsmart/EditProfileActivity.kt:17:34 Unresolved reference 'TextInputEditText'.
+e: file:///C:/Users/C.MADHU%20SUDHAN%20NAIDU/AndroidStudioProjects/Growsmart/app/src/main/java/com/simats/growsmart/EditProfileActivity.kt:18:35 Unresolved reference 'TextInputEditText'.
+e: file:///C:/Users/C.MADHU%20SUDHAN%20NAIDU/AndroidStudioProjects/Growsmart/app/src/main/java/com/simats/growsmart/EditProfileActivity.kt:19:35 Unresolved reference 'TextInputEditText'.
+e: file:///C:/Users/C.MADHU%20SUDHAN%20NAIDU/AndroidStudioProjects/Growsmart/app/src/main/java/com/simats/growsmart/EditProfileActivity.kt:20:38 Unresolved reference 'TextInputEditText'.
+e: file:///C:/Users/C.MADHU%20SUDHAN%20NAIDU/AndroidStudioProjects/Growsmart/app/src/main/java/com/simats/growsmart/EditProfileActivity.kt:32:18 Cannot infer type for this parameter. Specify it explicitly.
+e: file:///C:/Users/C.MADHU%20SUDHAN%20NAIDU/AndroidStudioProjects/Growsmart/app/src/main/java/com/simats/growsmart/EditProfileActivity.kt:32:18 Not enough information to infer type argument for 'T'.
+e: file:///C:/Users/C.MADHU%20SUDHAN%20NAIDU/AndroidStudioProjects/Growsmart/app/src/main/java/com/simats/growsmart/EditProfileActivity.kt:33:19 Cannot infer type for this parameter. Specify it explicitly.
+e: file:///C:/Users/C.MADHU%20SUDHAN%20NAIDU/AndroidStudioProjects/Growsmart/app/src/main/java/com/simats/growsmart/EditProfileActivity.kt:33:19 Not enough information to infer type argument for 'T'.
+e: file:///C:/Users/C.MADHU%20SUDHAN%20NAIDU/AndroidStudioProjects/Growsmart/app/src/main/java/com/simats/growsmart/EditProfileActivity.kt:34:19 Cannot infer type for this parameter. Specify it explicitly.
+e: file:///C:/Users/C.MADHU%20SUDHAN%20NAIDU/AndroidStudioProjects/Growsmart/app/src/main/java/com/simats/growsmart/EditProfileActivity.kt:34:19 Not enough information to infer type argument for 'T'.
+e: file:///C:/Users/C.MADHU%20SUDHAN%20NAIDU/AndroidStudioProjects/Growsmart/app/src/main/java/com/simats/growsmart/EditProfileActivity.kt:35:22 Cannot infer type for this parameter. Specify it explicitly.
+e: file:///C:/Users/C.MADHU%20SUDHAN%20NAIDU/AndroidStudioProjects/Growsmart/app/src/main/java/com/simats/growsmart/EditProfileActivity.kt:35:22 Not enough information to infer type argument for 'T'.
+e: file:///C:/Users/C.MADHU%20SUDHAN%20NAIDU/AndroidStudioProjects/Growsmart/app/src/main/java/com/simats/growsmart/EditProfileActivity.kt:43:16 Unresolved reference 'setText'.
+e: file:///C:/Users/C.MADHU%20SUDHAN%20NAIDU/AndroidStudioProjects/Growsmart/app/src/main/java/com/simats/growsmart/EditProfileActivity.kt:50:29 Unresolved reference 'setText'.
+e: file:///C:/Users/C.MADHU%20SUDHAN%20NAIDU/AndroidStudioProjects/Growsmart/app/src/main/java/com/simats/growsmart/EditProfileActivity.kt:51:32 Unresolved reference 'setText'.
+e: file:///C:/Users/C.MADHU%20SUDHAN%20NAIDU/AndroidStudioProjects/Growsmart/app/src/main/java/com/simats/growsmart/EditProfileActivity.kt:83:27 Unresolved reference 'text'.
+e: file:///C:/Users/C.MADHU%20SUDHAN%20NAIDU/AndroidStudioProjects/Growsmart/app/src/main/java/com/simats/growsmart/EditProfileActivity.kt:84:29 Unresolved reference 'text'.
+e: file:///C:/Users/C.MADHU%20SUDHAN%20NAIDU/AndroidStudioProjects/Growsmart/app/src/main/java/com/simats/growsmart/EditProfileActivity.kt:85:35 Unresolved reference 'text'.
+
+> Task :app:compileDebugKotlin FAILED
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:compileDebugKotlin'.
+> A failure occurred while executing org.jetbrains.kotlin.compilerRunner.GradleCompilerRunnerWithWorkers$GradleKotlinCompilerWorkAction
+   > Compilation error. See log for more details
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 17s
+6 actionable tasks: 1 executed, 5 up-to-date

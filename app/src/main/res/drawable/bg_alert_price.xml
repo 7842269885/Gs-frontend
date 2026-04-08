@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Main Background -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/white" />
+            <corners android:radius="16dp" />
+        </shape>
+    </item>
+    <!-- Left Stripe -->
+    <item android:width="6dp" android:gravity="start">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/blue_primary" />
+            <corners android:topLeftRadius="16dp" android:bottomLeftRadius="16dp" />
+        </shape>
+    </item>
+</layer-list>

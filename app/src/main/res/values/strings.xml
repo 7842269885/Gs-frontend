@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Growsmart</string>
+    <string name="settings">Settings</string>
+    <string name="language">App Language</string>
+    <string name="notifications">Notifications</string>
+    <string name="appearance">Appearance</string>
+    <string name="dark_mode">Dark Mode</string>
+    <string name="account">Account</string>
+    <string name="delete_account">Delete Account</string>
+    <string name="save_continue">Save &amp; Continue</string>
+    <string name="phone_error_india">India phone numbers must be exactly 10 digits</string>
+    <string name="general">General</string>
+    <string name="select_language">Select Language</string>
+    
+    <!-- Auth Screens -->
+    <string name="welcome_growsmart">Welcome to GrowSmart</string>
+    <string name="journey_starts_here">Your journey to intelligent gardening starts here</string>
+    <string name="full_name">Full Name</string>
+    <string name="email_address">Email Address</string>
+    <string name="password">Password</string>
+    <string name="join_growsmart">Join GrowSmart</string>
+    <string name="already_part">Already part of the garden? </string>
+    <string name="sign_in">Sign In</string>
+    <string name="create_account">Create Account</string>
+    
+    <!-- Home Screen -->
+    <string name="good_morning">Good Morning,</string>
+    <string name="good_afternoon">Good Afternoon,</string>
+    <string name="good_evening">Good Evening,</string>
+    <string name="garden_healthy">Your garden is healthy today! ✨</string>
+    <string name="plants_count">🌱 %d Plants</string>
+    <string name="needs_care_count">⚠ %d Needs Care</string>
+    <string name="today_tasks">Today\'s Tasks</string>
+    <string name="all_set_today">You\'re all set for today 🎉</string>
+    <string name="quick_insights">Quick Insights</string>
+    <string name="core_features">Core Features</string>
+    <string name="plant_identifier">Plant Identifier</string>
+    <string name="health_scanner">Health Scanner</string>
+    <string name="my_garden">My Garden</string>
+    <string name="garden_planner">Garden Planner</string>
+    <string name="crop_recs">Crop Recs</string>
+    <string name="guides">Guides</string>
+    <string name="care">Care</string>
+    
+    <!-- Profile Screen -->
+    <string name="my_profile">My Profile</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="garden_type">Garden Type</string>
+    <string name="location">Location</string>
+    <string name="size">Size</string>
+    <string name="account_legal">Account &amp; Legal</string>
+    <string name="logout">Logout</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="terms_conditions">Terms &amp; Conditions</string>
+    
+    <!-- Weather Screen -->
+    <string name="garden_weather">Garden Weather</string>
+    <string name="hourly_roadmap">Hourly Roadmap</string>
+    <string name="gold_standard_advice">Gold Standard Advice</string>
+    <string name="next_7_days">Next 7 Days</string>
+    <string name="humidity">Humidity</string>
+    <string name="wind">Wind</string>
+    <string name="uv_index">UV Index</string>
+</resources>

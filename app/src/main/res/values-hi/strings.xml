@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ग्रोस्मार्ट (Growsmart)</string>
+    <string name="settings">सेटिंग्स</string>
+    <string name="language">ऐप की भाषा</string>
+    <string name="notifications">सूचनाएं</string>
+    <string name="appearance">दिखावट</string>
+    <string name="dark_mode">डार्क मोड</string>
+    <string name="account">खाता</string>
+    <string name="delete_account">खाता हटाएं</string>
+    <string name="save_continue">सहेजें और जारी रखें</string>
+    <string name="phone_error_india">भारतीय फोन नंबर ठीक 10 अंकों का होना चाहिए</string>
+    <string name="general">सामान्य</string>
+    <string name="select_language">भाषा चुनें</string>
+    
+    <!-- Auth Screens -->
+    <string name="welcome_growsmart">ग्रोस्मार्ट (GrowSmart) में आपका स्वागत है</string>
+    <string name="journey_starts_here">आपकी बुद्धिमान बागवानी की यात्रा यहाँ से शुरू होती है</string>
+    <string name="full_name">पूरा नाम</string>
+    <string name="email_address">ईमेल पता</string>
+    <string name="password">पासवर्ड</string>
+    <string name="join_growsmart">ग्रोस्मार्ट से जुड़ें</string>
+    <string name="already_part">क्या आप पहले से ही बगीचे का हिस्सा हैं? </string>
+    <string name="sign_in">साइन इन करें</string>
+    <string name="create_account">खाता बनाएं</string>
+    
+    <!-- Home Screen -->
+    <string name="good_morning">शुभ प्रभात,</string>
+    <string name="good_afternoon">नमस्ते,</string>
+    <string name="good_evening">शुभ संध्या,</string>
+    <string name="garden_healthy">आपका बगीचा आज स्वस्थ है! ✨</string>
+    <string name="plants_count">🌱 %d पौधे</string>
+    <string name="needs_care_count">⚠ %d देखभाल की आवश्यकता</string>
+    <string name="today_tasks">आज के कार्य</string>
+    <string name="all_set_today">आप आज के लिए पूरी तरह तैयार हैं 🎉</string>
+    <string name="quick_insights">त्वरित जानकारी</string>
+    <string name="core_features">मुख्य विशेषताएं</string>
+    <string name="plant_identifier">पौधे की पहचान</string>
+    <string name="health_scanner">स्वास्थ्य स्कैनर</string>
+    <string name="my_garden">मेरा बगीचा</string>
+    <string name="garden_planner">बगीचा योजनाकार</string>
+    <string name="crop_recs">फसल सुझाव</string>
+    <string name="guides">गाइड</string>
+    <string name="care">देखभाल</string>
+    
+    <!-- Profile Screen -->
+    <string name="my_profile">मेरी प्रोफाइल</string>
+    <string name="edit_profile">प्रोफाइल संपादित करें</string>
+    <string name="garden_type">बगीचे का प्रकार</string>
+    <string name="location">स्थान</string>
+    <string name="size">आकार</string>
+    <string name="account_legal">खाता और कानूनी</string>
+    <string name="logout">लॉग आउट</string>
+    <string name="privacy_policy">गोपनीयता नीति</string>
+    <string name="terms_conditions">नियम और शर्तें</string>
+    
+    <!-- Weather Screen -->
+    <string name="garden_weather">बगीचे का मौसम</string>
+    <string name="hourly_roadmap">प्रति घंटा रोडमैप</string>
+    <string name="gold_standard_advice">स्वर्ण मानक सलाह</string>
+    <string name="next_7_days">अगले 7 दिन</string>
+    <string name="humidity">आर्द्रता</string>
+    <string name="wind">हवा</string>
+    <string name="uv_index">यूवी इंडेक्स</string>
+</resources>
